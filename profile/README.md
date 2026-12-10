@@ -1,21 +1,21 @@
 # Welcome to our Very Real Business
 
-Very Real Business Inc. takes pride in just how real our business is.
+Womp womp, womp womp womp womp womwomp.
 
 ## What We Do
 
-We specialize in creating code that works on a technicality.
+Womp womp womp womp womp womp womp, womp.
 
-**Code that *kinda* works still works!**
+**Womp womp *womp* womp womp!**
 
 ## Who We Are
 
-We consist of: 
+Womp Womp:
 
-- Red Marauder, our on-premises woman
+- Womp Womp, Womp Womp
 
-- Iris Vieques, our DEI hire (cisgender)
+- Womp Womp, Womp (Womp)
 
 ## Give Us Money!
 
-Do it you coward.
+WOMP WOMP WOMP
